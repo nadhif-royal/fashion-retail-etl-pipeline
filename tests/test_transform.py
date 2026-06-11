@@ -14,7 +14,7 @@ def test_transform_price_and_strings():
     df_clean = clean_and_transform_data(df_raw)
     
     assert len(df_clean) == 1
-    assert df_clean.iloc[0]['Price'] == 160000
+    assert df_clean.iloc[0]['Price'] == 160000.0  
     assert df_clean.iloc[0]['Rating'] == 4.8
     assert df_clean.iloc[0]['Colors'] == 3
     assert df_clean.iloc[0]['Size'] == "M"

@@ -12,6 +12,10 @@ def run_etl_pipeline():
     print("2. Transforming data...")
     clean_data = clean_and_transform_data(raw_data)
     print(f"Transformed data. {len(clean_data)} rows remaining.")
+    
+    print("\n--- Verifikasi Tipe Data Akhir ---")
+    print(clean_data.info())
+    print("----------------------------------\n")
 
     print("3. Loading data to CSV...")
     load_data_to_csv(clean_data, "products.csv")
