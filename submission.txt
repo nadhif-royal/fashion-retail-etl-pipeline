@@ -1,0 +1,11 @@
+Cara menjalankan script ETL Pipeline:
+python main.py
+
+Cara menjalankan Unit Test:
+python -m pytest tests/
+
+Cara menjalankan Test Coverage:
+python -m pytest --cov=utils tests/
+
+URL Google Sheets:
+- (Sesuai target Kriteria Basic/Skilled, penyimpanan data pada submission ini berfokus menggunakan repositori data Flat File / products.csv)
